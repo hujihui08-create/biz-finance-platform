@@ -1,0 +1,69 @@
+# 环境文件和密钥
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.*
+*secret*
+
+# IDE 和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Node.js 依赖
+node_modules/
+
+# 构建输出
+dist/
+build/
+out/
+
+# 日志
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 依赖目录
+*.pid
+*.seed
+*.pid.lock
+
+# 覆盖目录
+coverage/
+.nyc_output/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# Go 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+tmp/
+server.exe
+main.exe
+
+# 测试文件
+test-result/
+*.test
+*.test.exe
+
+# Swagger 生成文件 (可选，根据需要保留)
+# docs/swagger.json
+# docs/swagger.yaml

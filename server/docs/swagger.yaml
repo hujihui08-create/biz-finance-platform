@@ -1,0 +1,9 @@
+swagger: "2.0"
+info:
+  description: 企业财务平台后端 API 服务
+  title: Biz Finance Platform API
+  contact: {}
+  version: "1.0"
+host: localhost:8080
+basePath: /api/v1
+paths: {}

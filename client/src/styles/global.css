@@ -1,0 +1,69 @@
+/* 全局样式 - 覆盖 Ant Design 主题变量 */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: PingFang SC, "苹方", -apple-system, "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ant Design 主题变量覆盖 */
+:root {
+  --ant-primary-color: #2563EB;
+  --ant-primary-color-hover: #1D4ED8;
+  --ant-primary-color-active: #1D4ED8;
+  --ant-primary-color-outline: rgba(37, 99, 235, 0.2);
+}
+
+/* 金额数字使用 tabular-nums 保证对齐 */
+.amount-value,
+.money-value,
+.statistic-value {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* 布局过渡动画 */
+.ant-layout-sider {
+  transition: all 0.2s;
+}
+
+/* 菜单样式微调 */
+.ant-menu-inline {
+  border-right: none !important;
+}
+
+/* 顶部栏阴影 + sticky */
+.ant-layout-header {
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* 内容区域最大宽度 */
+.ant-layout-content {
+  max-width: 1200px;
+}
